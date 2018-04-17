@@ -1,0 +1,15 @@
+# What is Angular?
+Angular is a JavaScript framework that helps developers to build smaller to large scale applications. Angular library provides a series of features that make it trivial to implement the complex requirements of modern applications, such as data binding, routing, and animations. 
+
+Angular is one of the only JavaScript libraries to provide a comprehensive style guide with a number of opinionated guidelines on how you could write your code with the framework.
+
+# Prerequisites
+Before starting of your Angular application, you may need some latest tools that are below.
+* [Nodejs](https://nodejs.org/en/)
+* [Git](https://git-scm.com/)
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Angular CLI](https://github.com/angular/angular-cli)
+
+For the CLI and generated project, you need the Node 6.9.0 or higher, together with NPM 3 or higher.
+
+# Downloading and Setting up
