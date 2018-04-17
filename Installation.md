@@ -10,6 +10,6 @@ Before starting of your Angular application, you may need some latest tools that
 * [Visual Studio Code](https://code.visualstudio.com/download)
 * [Angular CLI](https://github.com/angular/angular-cli)
 
-For the CLI and generated project, you need the Node 6.9.0 or higher, together with NPM 3 or higher.
+For the CLI generated project, you need the Node 6.9.0 or higher.
 
 # Downloading and Setting up
