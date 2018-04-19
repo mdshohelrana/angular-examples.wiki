@@ -18,3 +18,21 @@ Download the prerequisites tools directly from the below link according to your 
 * [Git](https://git-scm.com/download/win)
 * [Visual Studio Code](https://code.visualstudio.com/download)
 * [Angular CLI](https://github.com/angular/angular-cli)
+
+After installing Nodejs, the node package manager (npm) should automatically be installed.
+> Test it out by doing: open command prompt and write
+> `npm --version` command
+
+After installing Git, the git package manager (git) should automatically be installed.
+> Test it out by doing: open command prompt and write
+> `git --version` command
+
+After installing Visual Studio Code, you can check the installed IDE from your start program menu.
+> Test it out by doing: open visual studio code IDE from start program menu.
+
+### Install Angular CLI
+Open command prompt window and write 
+```bash
+npm install -g @angular/cli
+```
+_N.B: Internet connection is needed before doing this job._
