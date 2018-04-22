@@ -21,11 +21,11 @@ Download the prerequisites tools directly from the below link according to your 
 
 After installing Nodejs, the node package manager (npm) should automatically be installed.
 > Test it out by doing: open terminal window and write the following command
-> `npm --version` command
+> `npm --version`
 
 After installing Git, the git package manager (git) should automatically be installed.
 > Test it out by doing: open terminal window and write the following command
-> `git --version` command
+> `git --version`
 
 After installing Visual Studio Code, you can check the installed IDE from your start program menu.
 > Test it out by doing: open visual studio code IDE from start program menu.
