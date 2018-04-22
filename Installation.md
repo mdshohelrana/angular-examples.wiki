@@ -31,7 +31,7 @@ After installing Visual Studio Code, you can check the installed IDE from your s
 > Test it out by doing: open visual studio code IDE from start program menu.
 
 ### Install Angular CLI
-Open command prompt window and write 
+Open command prompt window and write the following command for global installation
 ```bash
 npm install -g @angular/cli
 ```
