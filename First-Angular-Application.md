@@ -18,3 +18,4 @@ ng serve --open
 You can open your application by using the `--open` (or just `-o`) option. Both command will automatically open your browser on http://localhost:4200/ or directly copy the link to browser address bar and see the application interface.
 
 Your app look like this.
+![Preview](https://raw.githubusercontent.com/mdshohelrana/examples-of-angular/master/src/assets/images/app-works "Preview")
