@@ -3,6 +3,6 @@
   * [First Angular Application](https://github.com/mdshohelrana/examples-of-angular/wiki/First-Angular-Application)
   * [Basic Architecture](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
   * [Features of Angular](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-  * [Angular Lifecycle Hook](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Angular Lifecycle Hook](https://github.com/mdshohelrana/examples-of-angular/wiki/Angular-Lifecycle-Hook)
 * [Medium]
 * [Advance]
