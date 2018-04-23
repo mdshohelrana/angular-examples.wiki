@@ -34,5 +34,13 @@ git add --all
 git commit -m "Your messages"
 git push -u origin master
 ```
+### Git user name settings
+```bash
+git config --global user.name "Shohel Rana"
+```
+### Git user name settings
+```bash
+git config --global user.email "email@example.com"
+```
 
 # Angular CLI
