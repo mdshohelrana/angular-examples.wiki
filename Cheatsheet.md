@@ -19,4 +19,20 @@ npm cache verify
 ```
 
 # GIT
+### Git clone
+```bash
+git clone "your repository name"
+git clone "your repository name" --"your favorite name"
+```
+### Pull code from server
+```bash
+git pull -f origin master
+```
+### Push code to server
+```bash
+git add --all
+git commit -m "Your messages"
+git push -u origin master
+```
+
 # Angular CLI
