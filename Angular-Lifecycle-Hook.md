@@ -1,1 +1,4 @@
-Life cycle Hook of Angular
+Every framework has a lifecycle, Here is the lifecycle managed by Angular. Angular creates it, renders it, creates and renders its children, checks it when its data-bound properties change, and destroys it before removing it from the DOM.
+
+## Component lifecycle
+## Directive lifecycle
