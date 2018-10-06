@@ -63,9 +63,11 @@ ng new <pr­oje­ct-­nam­e> [options]
 ```bash
 ng init <pr­oje­ct-­nam­e> [options]
 ```
-Opti­ons:
+#### Opti­ons:
+```bash
 --dry-run (Outputs results but does not create the project)
 --verbose (Output all the things­!!!1!)
 --skip-npm (Does not run npm commands after project creation)
 --skip-git (Does not initialize the repo as a git repo
 --dire­ctory (Specify the parent directory when creating the project)
+```
