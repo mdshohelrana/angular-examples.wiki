@@ -44,3 +44,26 @@ git config --global user.email "email@example.com"
 ```
 
 # Angular CLI
+### Packages Installation
+```bash
+npm install -g @angular/cli
+```
+### Update Packages
+```bash
+npm uninstall -g @angular/cli
+npm cache clean
+npm install -g @angular/cli
+```
+### Creating Projects
+```bash
+`ng new <pr­oje­ct-­nam­e> [options]`
+Creates a new angular project in the current directory
+`ng init <pr­oje­ct-­nam­e> [options]`
+Creates a new angular project in the current folder
+Opti­ons:
+`--dry-run` (Outputs results but does not create the project)
+`--verbose` (Output all the things­!!!1!)
+`--skip-npm` (Does not run npm commands after project creation)
+`--skip-git` (Does not initialize the repo as a git repo
+`--dire­ctory` (Specify the parent directory when creating the project)
+```
