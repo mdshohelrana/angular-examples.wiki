@@ -55,15 +55,17 @@ npm cache clean
 npm install -g @angular/cli
 ```
 ### Creating Projects
+#### Creates a new angular project in the current directory
 ```bash
-`ng new <pr­oje­ct-­nam­e> [options]`
-Creates a new angular project in the current directory
-`ng init <pr­oje­ct-­nam­e> [options]`
-Creates a new angular project in the current folder
-Opti­ons:
-`--dry-run` (Outputs results but does not create the project)
-`--verbose` (Output all the things­!!!1!)
-`--skip-npm` (Does not run npm commands after project creation)
-`--skip-git` (Does not initialize the repo as a git repo
-`--dire­ctory` (Specify the parent directory when creating the project)
+ng new <pr­oje­ct-­nam­e> [options]
 ```
+#### Creates a new angular project in the current folder
+```bash
+ng init <pr­oje­ct-­nam­e> [options]
+```
+Opti­ons:
+--dry-run (Outputs results but does not create the project)
+--verbose (Output all the things­!!!1!)
+--skip-npm (Does not run npm commands after project creation)
+--skip-git (Does not initialize the repo as a git repo
+--dire­ctory (Specify the parent directory when creating the project)
